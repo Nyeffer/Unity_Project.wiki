@@ -1,10 +1,13 @@
 
 # GDD - Terraria_ish
-** Overview and Intended Platform**
+** Overview and Intended Platform
+
   2D platformer, action-adventure game that's similar to Terraria. This game will
   have a procedural generation for the Open World. It'll be release in PC. 
   The Team will look into the possible of other Platforms
+
 ** Target Demographic and ESRB
+
   This primary will be open to all ages. The Exploration that the game offers
   for explorers while challenge seeking player will fond to the various enemies 
   and Bosses in the game.
