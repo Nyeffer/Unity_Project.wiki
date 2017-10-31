@@ -38,5 +38,7 @@
      - Enemies
      - Treasures
      - Bosses
+
 ** Team
+
   - Jeffherson Vega
