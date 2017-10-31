@@ -9,6 +9,8 @@
   for explorers while challenge seeking player will fond to the various enemies 
   and Bosses in the game.
  ![](https://vignette.wikia.nocookie.net/nintendo/images/8/80/ESRB_2013_Everyone.svg.png/revision/latest?cb=20170912015919&path-prefix=en)
+
+
 ** Selling Point
   - The extensive exploration
   - Challenge presented by the Enemies and Bosses
